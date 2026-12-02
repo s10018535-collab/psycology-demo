@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MindLab — Explore the Architecture of Human Thought</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="logo">Mind<span>Lab</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#theories">Theories</a></li>
+        <li><a href="#personalities">Personality</a></li>
+        <li><a href="#biases">Cognitive Biases</a></li>
+        <li><a href="#quotes">Wisdom</a></li>
+        <li><a href="#quiz">Take the Test</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="home">
+    <div class="hero-content">
+      <h1 class="fade-in">Understand the <span class="highlight">Mind</span>,<br/>Understand Yourself.</h1>
+      <p class="fade-in delay-1">A journey through human psychology — from Freud's unconscious to Kahneman's fast and slow thinking.</p>
+      <a href="#theories" class="btn fade-in delay-2">Begin the Journey</a>
+    </div>
+    <div class="brain-orb" aria-hidden="true"></div>
+  </header>
+
+  <!-- ===== THEORIES ===== -->
+  <section class="section" id="theories">
+    <h2 class="section-title">Great Minds of Psychology</h2>
+    <p class="section-sub">Ideas that changed how we understand ourselves.</p>
+    <div class="card-grid">
+      <article class="card">
+        <div class="card-icon">🧠</div>
+        <h3>Sigmund Freud</h3>
+        <p class="tagline">The Unconscious Mind</p>
+        <p>Our behavior is shaped by hidden drives. The mind has three layers: the <strong>Id</strong> (desires), the <strong>Ego</strong> (reality), and the <strong>Superego</strong> (morality). Much of who we are lives beneath awareness.</p>
+        <p class="book">📖 <em>The Interpretation of Dreams</em> (1899)</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🌗</div>
+        <h3>Carl Jung</h3>
+        <p class="tagline">Archetypes &amp; the Collective Unconscious</p>
+        <p>Beyond personal experience lies a shared unconscious filled with <strong>archetypes</strong> — the Hero, the Shadow, the Wise Old Man — that appear in myths, dreams, and stories across all cultures.</p>
+        <p class="book">📖 <em>Man and His Symbols</em> (1964)</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🔺</div>
+        <h3>Abraham Maslow</h3>
+        <p class="tagline">The Hierarchy of Needs</p>
+        <p>Humans climb a pyramid: physiological needs, safety, love &amp; belonging, esteem, and finally <strong>self-actualization</strong> — becoming the fullest version of oneself.</p>
+        <p class="book">📖 <em>Motivation and Personality</em> (1954)</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚡</div>
+        <h3>Daniel Kahneman</h3>
+        <p class="tagline">Thinking, Fast and Slow</p>
+        <p>The mind runs two systems: <strong>System 1</strong> — fast, intuitive, emotional; and <strong>System 2</strong> — slow, deliberate, logical. Most of our choices are made by System 1 without us noticing.</p>
+        <p class="book">📖 <em>Thinking, Fast and Slow</em> (2011)</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🪞</div>
+        <h3>Carl Rogers</h3>
+        <p class="tagline">The Self-Concept</p>
+        <p>We grow when our <strong>ideal self</strong> and <strong>real self</strong> align. Unconditional positive regard — being accepted without judgment — is the soil in which people flourish.</p>
+        <p class="book">📖 <em>On Becoming a Person</em> (1961)</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">🐒</div>
+        <h3>B.F. Skinner</h3>
+        <p class="tagline">Operant Conditioning</p>
+        <p>Behavior is learned through <strong>reinforcement and punishment</strong>. Behaviors that are rewarded repeat; behaviors that are ignored or punished fade. The foundation of modern habit science.</p>
+        <p class="book">📖 <em>Beyond Freedom and Dignity</em> (1971)</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PERSONALITY SLIDER ===== -->
+  <section class="section alt" id="personalities">
+    <h2 class="section-title">The Big Five Personality Traits</h2>
+    <p class="section-sub">Drag the sliders — where do you fall on each dimension? (Inspired by the OCEAN model)</p>
+    <div class="traits" id="traits">
+      <div class="trait">
+        <label>Openness <span class="trait-val" id="val-openness">50%</span></label>
+        <input type="range" min="0" max="100" value="50" data-trait="openness" />
+        <p class="trait-desc" id="desc-openness">Balanced between curiosity and practicality.</p>
+      </div>
+      <div class="trait">
+        <label>Conscientiousness <span class="trait-val" id="val-conscientiousness">50%</span></label>
+        <input type="range" min="0" max="100" value="50" data-trait="conscientiousness" />
+        <p class="trait-desc" id="desc-conscientiousness">A mix of spontaneity and discipline.</p>
+      </div>
+      <div class="trait">
+        <label>Extraversion <span class="trait-val" id="val-extraversion">50%</span></label>
+        <input type="range" min="0" max="100" value="50" data-trait="extraversion" />
+        <p class="trait-desc" id="desc-extraversion">Comfortable in both solitude and crowds.</p>
+      </div>
+      <div class="trait">
+        <label>Agreeableness <span class="trait-val" id="val-agreeableness">50%</span></label>
+        <input type="range" min="0" max="100" value="50" data-trait="agreeableness" />
+        <p class="trait-desc" id="desc-agreeableness">A blend of warmth and healthy skepticism.</p>
+      </div>
+      <div class="trait">
+        <label>Neuroticism <span class="trait-val" id="val-neuroticism">50%</span></label>
+        <input type="range" min="0" max="100" value="50" data-trait="neuroticism" />
+        <p class="trait-desc" id="desc-neuroticism">Average emotional sensitivity.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== COGNITIVE BIASES ===== -->
+  <section class="section" id="biases">
+    <h2 class="section-title">The Traps of the Mind</h2>
+    <p class="section-sub">Cognitive biases — shortcuts that fool even the smartest thinkers. Click one to explore.</p>
+    <div class="bias-list" id="biasList"></div>
+  </section>
+
+  <!-- ===== QUOTES ===== -->
+  <section class="section alt" id="quotes">
+    <h2 class="section-title">Wisdom from the Masters</h2>
+    <div class="quote-box">
+      <blockquote id="quoteText"></blockquote>
+      <p class="quote-author" id="quoteAuthor"></p>
+      <div class="quote-nav">
+        <button class="btn-small" id="prevQuote">&larr; Prev</button>
+        <button class="btn-small" id="nextQuote">Next &rarr;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUIZ ===== -->
+  <section class="section" id="quiz">
+    <h2 class="section-title">Which Thinking Style Dominates You?</h2>
+    <p class="section-sub">A mini personality test inspired by Jungian typology.</p>
+    <div class="quiz-box
